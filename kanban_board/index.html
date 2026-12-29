@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow | Kanban Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">PROJECT WORKSPACE</p>
+        <h1>TaskFlow <span>Board</span></h1>
+        <p class="subtitle">Plan your work. Keep moving forward.</p>
+      </div>
+
+      <form class="add-task-form">
+        <label class="sr-only" for="task-title">Task title</label>
+        <input id="task-title" type="text" placeholder="What needs to be done?" />
+        <label class="sr-only" for="task-priority">Priority</label>
+        <select id="task-priority">
+          <option value="low">Low priority</option>
+          <option value="medium" selected>Medium priority</option>
+          <option value="high">High priority</option>
+        </select>
+        <button type="button">＋ Add task</button>
+      </form>
+    </header>
+
+    <main>
+      <section class="board" aria-label="Kanban board">
+        <section class="column todo">
+          <div class="column-heading">
+            <div><span class="column-dot"></span><h2>To Do</h2></div>
+            <span class="task-count">3</span>
+          </div>
+          <article class="task-card">
+            <div class="card-top"><span class="priority priority-high">High</span><span class="card-menu">•••</span></div>
+            <h3>Plan the landing page</h3>
+            <p>Outline the main sections and page content.</p>
+            <div class="card-footer"><span>◷ Due Jan 08</span><span class="avatar">AR</span></div>
+          </article>
+          <article class="task-card">
+            <div class="card-top"><span class="priority priority-medium">Medium</span><span class="card-menu">•••</span></div>
+            <h3>Collect project references</h3>
+            <p>Find examples for layout and visual direction.</p>
+            <div class="card-footer"><span>◷ Due Jan 10</span><span class="avatar purple">NK</span></div>
+          </article>
+          <article class="task-card">
+            <div class="card-top"><span class="priority priority-low">Low</span><span class="card-menu">•••</span></div>
+            <h3>Choose a colour palette</h3>
+            <p>Pick a consistent set of interface colours.</p>
+            <div class="card-footer"><span>◷ Due Jan 12</span><span class="avatar green">SM</span></div>
+          </article>
+        </section>
+
+        <section class="column progress">
+          <div class="column-heading">
+            <div><span class="column-dot"></span><h2>In Progress</h2></div>
+            <span class="task-count">2</span>
+          </div>
+          <article class="task-card">
+            <div class="card-top"><span class="priority priority-high">High</span><span class="card-menu">•••</span></div>
+            <h3>Build the HTML structure</h3>
+            <p>Create the header, form and three board columns.</p>
+            <div class="card-footer"><span>◷ Due Jan 06</span><span class="avatar orange">JD</span></div>
+          </article>
+          <article class="task-card">
+            <div class="card-top"><span class="priority priority-medium">Medium</span><span class="card-menu">•••</span></div>
+            <h3>Style reusable task cards</h3>
+            <p>Use one card design throughout the board.</p>
+            <div class="card-footer"><span>◷ Due Jan 07</span><span class="avatar">AR</span></div>
+          </article>
+        </section>
+
+        <section class="column done">
+          <div class="column-heading">
+            <div><span class="column-dot"></span><h2>Done</h2></div>
+            <span class="task-count">1</span>
+          </div>
+          <article class="task-card completed">
+            <div class="card-top"><span class="priority priority-low">Low</span><span class="card-menu">•••</span></div>
+            <h3>Set up the project folder</h3>
+            <p>Create the starter files and initialise Git.</p>
+            <div class="card-footer"><span>✓ Completed</span><span class="avatar green">SM</span></div>
+          </article>
+          <div class="empty-hint">
+            <span>✓</span>
+            <p>Nice work!<br>More completed tasks will appear here.</p>
+          </div>
+        </section>
+      </section>
+    </main>
+    <footer>TaskFlow · A simple space to organise your work</footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
